@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNN Clone - Latest News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">CNN</div>
+    <div class="header-title">BREAKING NEWS NETWORK</div>
+    <button id="menuBtn">☰</button>
+</header>
+
+<nav class="navbar" id="navbar">
+    <a href="#" data-category="Home">Home</a>
+    <a href="#" data-category="World">World</a>
+    <a href="#" data-category="Politics">Politics</a>
+    <a href="#" data-category="Business">Business</a>
+    <a href="#" data-category="Technology">Technology</a>
+    <a href="#" data-category="Sports">Sports</a>
+    <a href="#" data-category="Entertainment">Entertainment</a>
+</nav>
+
+<section class="breaking">
+    <strong>BREAKING NEWS</strong>
+    <span>Welcome to CNN Clone - Your News, Your World!</span>
+</section>
+
+<main class="container">
+
+    <section class="main-news">
+        <h1>Latest News</h1>
+
+        <input type="text" id="searchInput"
+        placeholder="Search news...">
+
+        <div class="news-grid" id="newsGrid">
+
+            <article class="news-card" data-category="World">
+                <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800" alt="World news">
+                <h2>World Leaders Discuss Global Issues</h2>
+                <p>Latest international news and important global updates.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+            <article class="news-card" data-category="Technology">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Technology">
+                <h2>New Technology Changing The World</h2>
+                <p>Discover the latest developments in technology and AI.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+            <article class="news-card" data-category="Business">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Business">
+                <h2>Global Business Market Updates</h2>
+                <p>Business, finance and market news from around the world.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+            <article class="news-card" data-category="Sports">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800" alt="Sports">
+                <h2>Latest Sports News</h2>
+                <p>Get the latest sports updates and match highlights.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+            <article class="news-card" data-category="Politics">
+                <img src="https://images.unsplash.com/photo-1520869562399-e772f042f422?w=800" alt="Politics">
+                <h2>Latest Political Developments</h2>
+                <p>Political news and important government updates.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+            <article class="news-card" data-category="Entertainment">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800" alt="Entertainment">
+                <h2>Entertainment News</h2>
+                <p>Movies, celebrities and entertainment updates.</p>
+                <button class="readBtn">Read More</button>
+            </article>
+
+        </div>
+    </section>
+
+    <aside class="sidebar">
+        <h2>Top Stories</h2>
+        <ul>
+            <li>Latest World News</li>
+            <li>Technology Updates</li>
+            <li>Business Headlines</li>
+            <li>Sports Highlights</li>
+        </ul>
+    </aside>
+
+</main>
+
+<div id="newsModal" class="modal">
+    <div class="modal-content">
+        <button id="closeModal">✖</button>
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<footer>
+    <h2>CNN Clone</h2>
+    <p>News from around the world.</p>
+    <p>© 2026 CNN Clone Demo. Educational Project.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
